@@ -20,6 +20,10 @@ StarRadar est un outil compagnon gratuit pour Star Citizen, une extension non of
 - **Groupe** : la position, l'orientation, le vaisseau et les boucliers de tes alliés, et des alertes à partager avec eux. Un groupe privé peut poser un point de ralliement.
 - **Raccourcis clavier** : une touche par type d'alerte et par vue, sans quitter le jeu.
 
+> **⚠️ La position et l'orientation ne sont pas justes à 100 %.** La télémétrie de Star Citizen ne donne pas toutes les informations nécessaires pour situer et orienter ton vaisseau. StarRadar calcule ce qui manque avec le journal du jeu et ce qui est affiché à l'écran, donc des écarts peuvent apparaître, pour toi comme pour tes alliés. La marge d'erreur estimée est affichée sous le vaisseau : verte, la position est précise ; orange ou rouge, elle l'est moins. Viser un ou deux points de quantum la recale.
+>
+> **⚠️ Position and orientation are not 100% accurate.** Star Citizen's telemetry does not provide everything needed to locate and orient your ship. StarRadar works out the rest from the game log and what is shown on screen, so offsets can appear, for you and for your allies. The estimated margin of error is shown under the ship: green means precise, orange or red means less so. Aiming at one or two quantum markers corrects it.
+
 ## Le radar et la starmap de Star Citizen en images
 
 | [![Le radar au-dessus de New Babbage, Star Citizen](images/radar-new-babbage.jpg)](images/radar-new-babbage.jpg)<br>Le radar au-dessus de New Babbage | [![Près de Seraphim Station, au-dessus de Crusader, Star Citizen](images/radar-seraphim.jpg)](images/radar-seraphim.jpg)<br>Près de Seraphim Station, au-dessus de Crusader |
