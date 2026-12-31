@@ -22,12 +22,12 @@ Images de l'application en mode démonstration : les positions, les alertes et l
 
 ## En vidéo
 
-| [![Survol de New Babbage](images/video-survol-new-babbage.webp)](videos/survol-new-babbage.mp4)<br>Survol de New Babbage | [![Des alliés et une alerte](images/video-allies-et-alerte.webp)](videos/allies-et-alerte.mp4)<br>Des alliés et une alerte |
+| [![Survol de New Babbage](images/video-survol-new-babbage.webp)](videos/survol-new-babbage.webp)<br>Survol de New Babbage ([mp4](videos/survol-new-babbage.mp4?raw=true)) | [![Des alliés et une alerte](images/video-allies-et-alerte.webp)](videos/allies-et-alerte.webp)<br>Des alliés et une alerte ([mp4](videos/allies-et-alerte.mp4?raw=true)) |
 | :---: | :---: |
-| [![Un saut quantum vers Hurston](images/video-saut-quantum.webp)](videos/saut-quantum.mp4)<br>Un saut quantum vers Hurston | [![Un jump point, de Stanton à Nyx](images/video-jump-point.webp)](videos/jump-point.mp4)<br>Un jump point, de Stanton à Nyx |
-| [![La starmap, de tous les systèmes à Orison](images/video-starmap.webp)](videos/starmap.mp4)<br>La starmap, de tous les systèmes à Orison | [![L'état du corps, quand le pouls monte](images/video-mon-corps.webp)](videos/mon-corps.mp4)<br>L'état du corps, quand le pouls monte |
+| [![Un saut quantum vers Hurston](images/video-saut-quantum.webp)](videos/saut-quantum.webp)<br>Un saut quantum vers Hurston ([mp4](videos/saut-quantum.mp4?raw=true)) | [![Un jump point, de Stanton à Nyx](images/video-jump-point.webp)](videos/jump-point.webp)<br>Un jump point, de Stanton à Nyx ([mp4](videos/jump-point.mp4?raw=true)) |
+| [![La starmap, de tous les systèmes à Orison](images/video-starmap.webp)](videos/starmap.webp)<br>La starmap, de tous les systèmes à Orison ([mp4](videos/starmap.mp4?raw=true)) | [![L'état du corps, quand le pouls monte](images/video-mon-corps.webp)](videos/mon-corps.webp)<br>L'état du corps, quand le pouls monte ([mp4](videos/mon-corps.mp4?raw=true)) |
 
-Clique sur un aperçu pour voir la vidéo entière. Le vol et les alliés sont fictifs, et les sauts sont raccourcis.
+Clique sur un aperçu pour voir la vidéo entière. Le lien « mp4 » télécharge la version en haute qualité. Le vol et les alliés sont fictifs, et les sauts sont raccourcis.
 
 ## Installation
 
