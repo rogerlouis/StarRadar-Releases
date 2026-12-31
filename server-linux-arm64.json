@@ -1,0 +1,7 @@
+{
+  "what": "server-linux-arm64",
+  "version": "0.7.12",
+  "size": 3316072,
+  "sha256": "c91091567d57010ba62a9e5813e975babf15ac856bed897ebc32a10fffc9bd8f",
+  "sign": "1fb0e823c006793a6b54964bcaa6a8e9d2a8da3a5af42cc175324b8d76e1562353cf4b2903599c8d03b512c76987992e979d26a8f7027be45f7a0d6412b70208"
+}
