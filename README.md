@@ -1,11 +1,33 @@
+<img src="icone.png" width="128" align="right" alt="">
+
 # StarRadar
 
-Radar et carte 3D pour Star Citizen. Ce dépôt ne contient que les programmes publiés ; StarRadar et ses serveurs y cherchent leurs mises à jour.
+Radar 3D et starmap pour Star Citizen, à côté du jeu ou par-dessus.
 
-**Télécharger :** [StarRadar-0.7.16.zip](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.7.16.zip) (Windows 10 ou 11, 64 bits). Le zip contient aussi le serveur de partage, pour Windows et Linux, et le mode d'emploi.
+**[Télécharger StarRadar 0.7.16](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.7.16.zip)** (Windows 10 ou 11, 64 bits)
 
-Décompresser le zip, puis lancer `starradar.exe`. Les versions suivantes s'installent toutes seules, jamais en plein vol.
+- **Radar** : une bulle de 100 km au maximum autour de ton vaisseau, avec le relief, les stations et les alliés.
+- **Starmap** : Stanton, Pyro et Nyx, avec leurs planètes, leurs stations et leurs avant-postes.
+- **Groupe** : la position, l'orientation et le vaisseau de tes alliés, et des alertes à partager avec eux.
 
-Les fichiers `.json` décrivent la dernière version de chaque programme, avec sa signature. StarRadar et ses serveurs refusent tout fichier qui n'est pas signé par l'auteur.
+## Installation
 
-StarRadar est un outil de fan, gratuit et non officiel. Il n'est ni affilié à Cloud Imperium Games ou Roberts Space Industries, ni approuvé par eux. Star Citizen® est une marque de Cloud Imperium Rights LLC.
+1. Décompresser le zip dans un dossier, puis lancer `starradar.exe`.
+2. Dans les options de Star Citizen (Comms, FOIP, VR & Head Tracking), activer la télémétrie et choisir une clé. StarRadar la lit ensuite tout seul sur ce PC.
+3. Pour voir ses alliés, saisir dans **Réglages** l'adresse et la clé du serveur de partage données par celui qui le tient.
+
+StarRadar cherche ses mises à jour ici et demande avant de les installer. Le zip contient aussi le serveur de partage, pour Windows et Linux, et le mode d'emploi complet.
+
+## Soutenir le projet
+
+StarRadar est gratuit et le restera. Les dons sont facultatifs : ils soutiennent le développement et ne débloquent rien.
+
+[![Soutenir StarRadar sur Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/sillios)
+
+## Bon à savoir
+
+StarRadar lit la télémétrie officielle du jeu, son journal et ce qui est affiché à l'écran. Il ne modifie rien dans le jeu et ne lui envoie aucune commande.
+
+Ce dépôt ne contient que les programmes publiés. Les fichiers `.json` décrivent la dernière version de chacun, avec sa signature : StarRadar et ses serveurs refusent tout fichier qui n'est pas signé par l'auteur.
+
+StarRadar est un projet de fan, non officiel. Il n'est ni affilié à Cloud Imperium Games ou Roberts Space Industries, ni approuvé par eux. Star Citizen® est une marque de Cloud Imperium Rights LLC.
