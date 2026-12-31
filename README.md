@@ -1,4 +1,4 @@
-<img src="icone.png" width="128" align="right" alt="">
+![StarRadar, radar 3D et starmap pour Star Citizen](images/couverture.jpg)
 
 # StarRadar
 
@@ -9,6 +9,16 @@ Radar 3D et starmap pour Star Citizen, à côté du jeu ou par-dessus.
 - **Radar** : une bulle de 100 km au maximum autour de ton vaisseau, avec le relief, les stations et les alliés.
 - **Starmap** : Stanton, Pyro et Nyx, avec leurs planètes, leurs stations et leurs avant-postes.
 - **Groupe** : la position, l'orientation et le vaisseau de tes alliés, et des alertes à partager avec eux.
+
+## En images
+
+| [![Le radar au-dessus de New Babbage](images/radar-new-babbage.jpg)](images/radar-new-babbage.jpg)<br>Le radar au-dessus de New Babbage | [![Près de Seraphim Station, au-dessus de Crusader](images/radar-seraphim.jpg)](images/radar-seraphim.jpg)<br>Près de Seraphim Station, au-dessus de Crusader |
+| :---: | :---: |
+| [![Pendant un saut quantum](images/saut-quantum.jpg)](images/saut-quantum.jpg)<br>Pendant un saut quantum | [![Un jump point entre Pyro et Nyx](images/jump-point.jpg)](images/jump-point.jpg)<br>Un jump point entre Pyro et Nyx |
+| [![La starmap, ici Crusader et ses environs](images/starmap-crusader.jpg)](images/starmap-crusader.jpg)<br>La starmap, ici Crusader et ses environs | [![Lorville vue de près](images/lorville.jpg)](images/lorville.jpg)<br>Lorville vue de près |
+| [![La roue pour placer une alerte](images/alertes.jpg)](images/alertes.jpg)<br>La roue pour placer une alerte | [![L'état du corps et les blessures, à pied](images/mon-corps.jpg)](images/mon-corps.jpg)<br>L'état du corps et les blessures, à pied |
+
+Images de l'application en mode démonstration : les positions, les alertes et les blessures sont fictives. Clique sur une image pour l'agrandir.
 
 ## Installation
 
