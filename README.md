@@ -22,7 +22,15 @@ StarRadar est un outil compagnon gratuit pour Star Citizen, une extension non of
 
 > **⚠️ La position et l'orientation ne sont pas justes à 100 %.** La télémétrie de Star Citizen ne donne pas toutes les informations nécessaires pour situer et orienter ton vaisseau. StarRadar calcule ce qui manque avec le journal du jeu et ce qui est affiché à l'écran, donc des écarts peuvent apparaître, pour toi comme pour tes alliés. La marge d'erreur estimée de la position est affichée sous le vaisseau : verte, moins de 2 km ; jaune, moins de 10 km ; orange, moins de 60 km ; rouge, peu fiable. Viser deux ou trois points de quantum, dans des directions différentes, la réduit.
 >
+> Pour limiter ces écarts, StarRadar se recale tout seul pendant le jeu :
+> - **position** : les points de quantum que tu vises, l'arrivée d'un saut, les lieux et objectifs nommés par le jeu, et la hauteur au-dessus du relief en vol bas ;
+> - **orientation** : l'horizon artificiel du HUD près d'un astre, et le ciel dans l'espace, quand il est reconnaissable.
+>
 > **⚠️ Position and orientation are not 100% accurate.** Star Citizen's telemetry does not provide everything needed to locate and orient your ship. StarRadar works out the rest from the game log and what is shown on screen, so offsets can appear, for you and for your allies. The estimated position error is shown under the ship: green, under 2 km; yellow, under 10 km; orange, under 60 km; red, unreliable. Aiming at two or three quantum markers in different directions reduces it.
+>
+> To limit these offsets, StarRadar recalibrates itself while you play:
+> - **position**: the quantum markers you aim at, the end of a jump, places and objectives named by the game, and your height above the terrain when flying low;
+> - **orientation**: the HUD's artificial horizon near a planet or moon, and the sky in open space, when it can be recognised.
 
 ## Le radar et la starmap de Star Citizen en images
 
