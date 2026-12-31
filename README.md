@@ -20,6 +20,15 @@ Radar 3D et starmap pour Star Citizen, à côté du jeu ou par-dessus.
 
 Images de l'application en mode démonstration : les positions, les alertes et les blessures sont fictives. Clique sur une image pour l'agrandir.
 
+## En vidéo
+
+| [![Survol de New Babbage](images/video-survol-new-babbage.webp)](videos/survol-new-babbage.mp4)<br>Survol de New Babbage | [![Des alliés et une alerte](images/video-allies-et-alerte.webp)](videos/allies-et-alerte.mp4)<br>Des alliés et une alerte |
+| :---: | :---: |
+| [![Un saut quantum vers Hurston](images/video-saut-quantum.webp)](videos/saut-quantum.mp4)<br>Un saut quantum vers Hurston | [![Un jump point, de Stanton à Nyx](images/video-jump-point.webp)](videos/jump-point.mp4)<br>Un jump point, de Stanton à Nyx |
+| [![La starmap, de tous les systèmes à Orison](images/video-starmap.webp)](videos/starmap.mp4)<br>La starmap, de tous les systèmes à Orison | [![L'état du corps, quand le pouls monte](images/video-mon-corps.webp)](videos/mon-corps.mp4)<br>L'état du corps, quand le pouls monte |
+
+Clique sur un aperçu pour voir la vidéo entière. Le vol et les alliés sont fictifs, et les sauts sont raccourcis.
+
 ## Installation
 
 1. Décompresser le zip dans un dossier, puis lancer `starradar.exe`.
