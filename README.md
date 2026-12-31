@@ -6,7 +6,7 @@ StarRadar est un outil compagnon gratuit pour Star Citizen, une extension non of
 
 *[English summary below](#english-3d-radar-and-starmap-for-star-citizen)*
 
-**[Télécharger StarRadar 0.10.0](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.10.0.zip)** (Windows 10 ou 11, 64 bits)
+**[Télécharger StarRadar 0.11.0](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.11.0.zip)** (Windows 10 ou 11, 64 bits)
 
 > **Un souci, une idée, un avis ?** N'hésite pas à [ouvrir une issue](https://github.com/rogerlouis/StarRadar-Releases/issues), même pour un détail : j'attends vos retours, ce sont eux qui font avancer StarRadar. Dans l'application, **Signaler un problème** prépare un fichier à y joindre.
 >
@@ -43,7 +43,7 @@ Clique sur un aperçu pour voir la vidéo entière. Le lien « mp4 » téléchar
 
 1. Décompresser le zip dans un dossier, puis lancer `starradar.exe`.
 2. Dans les options de Star Citizen (Comms, FOIP, VR & Head Tracking), activer la télémétrie et choisir une clé. StarRadar la lit ensuite tout seul sur ce PC.
-3. Pour voir ses alliés, saisir dans **Réglages** l'adresse et la clé du serveur de partage données par celui qui le tient.
+3. Suivre le guide qui s'ouvre au premier lancement. Pour voir ses alliés, il demande l'adresse et la clé du serveur de partage, données par celui qui le tient.
 
 L'interface est en français ou en anglais, au choix dans les réglages. StarRadar cherche ses mises à jour ici et demande avant de les installer. Le zip contient aussi le serveur de partage, pour Windows et Linux, et le mode d'emploi complet.
 
