@@ -4,11 +4,12 @@
 
 Radar 3D et starmap pour Star Citizen, à côté du jeu ou par-dessus.
 
-**[Télécharger StarRadar 0.7.16](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.7.16.zip)** (Windows 10 ou 11, 64 bits)
+**[Télécharger StarRadar 0.8.0](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.8.0.zip)** (Windows 10 ou 11, 64 bits)
 
 - **Radar** : une bulle de 100 km au maximum autour de ton vaisseau, avec le relief, les stations et les alliés.
 - **Starmap** : Stanton, Pyro et Nyx, avec leurs planètes, leurs stations et leurs avant-postes.
-- **Groupe** : la position, l'orientation et le vaisseau de tes alliés, et des alertes à partager avec eux.
+- **Planètes de près** : le relief, les forêts, les buissons et les rochers du jeu, selon le climat de l'endroit.
+- **Groupe** : la position, l'orientation, le vaisseau et les boucliers de tes alliés, et des alertes à partager avec eux.
 
 ## En images
 
