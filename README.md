@@ -1,14 +1,18 @@
-![StarRadar, radar 3D et starmap pour Star Citizen](images/couverture.jpg)
+![StarRadar, radar 3D, starmap et overlay pour Star Citizen](images/couverture.jpg)
 
-# StarRadar
+# StarRadar : radar 3D, starmap et télémétrie pour Star Citizen
 
-Radar 3D et starmap pour Star Citizen, à côté du jeu ou par-dessus.
+StarRadar est un outil compagnon gratuit pour Star Citizen, une extension non officielle qui tourne à côté du jeu ou par-dessus, en overlay. Il lit la télémétrie du jeu pour afficher ton vaisseau et tes alliés sur un radar 3D et une carte de Stanton, Pyro et Nyx.
+
+*[English summary below](#english)*
 
 **[Télécharger StarRadar 0.8.0](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.8.0.zip)** (Windows 10 ou 11, 64 bits)
 
 - **Radar** : une bulle de 100 km au maximum autour de ton vaisseau, avec le relief, les stations et les alliés.
 - **Starmap** : Stanton, Pyro et Nyx, avec leurs planètes, leurs stations et leurs avant-postes.
 - **Planètes de près** : le relief, les forêts, les buissons et les rochers du jeu, selon le climat de l'endroit.
+- **Télémétrie en direct** : le trajet quantique, le cap, l'altitude, les boucliers et l'état du corps, lus dans les données que le jeu fournit.
+- **Overlay** : le radar par-dessus le jeu, en mode de fenêtre Borderless, sans rien injecter dans Star Citizen.
 - **Groupe** : la position, l'orientation, le vaisseau et les boucliers de tes alliés, et des alertes à partager avec eux.
 
 ## En images
@@ -38,6 +42,18 @@ Clique sur un aperçu pour voir la vidéo entière. Le lien « mp4 » téléchar
 
 StarRadar cherche ses mises à jour ici et demande avant de les installer. Le zip contient aussi le serveur de partage, pour Windows et Linux, et le mode d'emploi complet.
 
+## English
+
+StarRadar is a free, unofficial companion app for Star Citizen on Windows: a 3D radar, an interactive starmap and an in-game overlay, driven by the game's own telemetry. It also reads the game log and the text shown on screen, changes nothing in the game and sends it no commands.
+
+- **3D radar**: a bubble of up to 100 km around your ship, with terrain, stations and allies.
+- **3D starmap**: the Stanton, Pyro and Nyx systems, with their planets, moons, stations, outposts and jump points.
+- **Live telemetry**: quantum travel, heading, altitude, shields and body status.
+- **Overlay**: the radar on top of the game in Borderless window mode, with nothing injected into the game.
+- **Group tracking**: share position, orientation, ship and alerts with your friends or org in real time, through a server one of you hosts.
+
+The app's interface is currently in French only. The download link is at the top of this page.
+
 ## Soutenir le projet
 
 StarRadar est gratuit et le restera. Les dons sont facultatifs : ils soutiennent le développement et ne débloquent rien.
@@ -50,4 +66,4 @@ StarRadar lit la télémétrie officielle du jeu, son journal et ce qui est affi
 
 Ce dépôt ne contient que les programmes publiés. Les fichiers `.json` décrivent la dernière version de chacun, avec sa signature : StarRadar et ses serveurs refusent tout fichier qui n'est pas signé par l'auteur.
 
-StarRadar est un projet de fan, non officiel. Il n'est ni affilié à Cloud Imperium Games ou Roberts Space Industries, ni approuvé par eux. Star Citizen® est une marque de Cloud Imperium Rights LLC.
+StarRadar est un projet de fan, non officiel (*unofficial fan project*). Il n'est ni affilié à Cloud Imperium Games ou Roberts Space Industries, ni approuvé par eux. Star Citizen® est une marque de Cloud Imperium Rights LLC.
