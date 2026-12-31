@@ -4,37 +4,37 @@
 
 StarRadar est un outil compagnon gratuit pour Star Citizen, une extension non officielle qui tourne à côté du jeu ou par-dessus, en overlay. Il lit la télémétrie du jeu pour afficher ton vaisseau et tes alliés sur un radar 3D et une carte de Stanton, Pyro et Nyx.
 
-*[English summary below](#english)*
+*[English summary below](#english-3d-radar-and-starmap-for-star-citizen)*
 
 **[Télécharger StarRadar 0.8.0](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.8.0.zip)** (Windows 10 ou 11, 64 bits)
 
 - **Radar** : une bulle de 100 km au maximum autour de ton vaisseau, avec le relief, les stations et les alliés.
-- **Starmap** : Stanton, Pyro et Nyx, avec leurs planètes, leurs stations et leurs avant-postes.
-- **Planètes de près** : le relief, les forêts, les buissons et les rochers du jeu, selon le climat de l'endroit.
+- **Starmap de Star Citizen** : Stanton, Pyro et Nyx, avec leurs planètes, leurs stations et leurs avant-postes.
+- **Planètes de près** : le relief, les forêts, les buissons et les rochers de Star Citizen, selon le climat de l'endroit.
 - **Télémétrie en direct** : le trajet quantique, le cap, l'altitude, les boucliers et l'état du corps, lus dans les données que le jeu fournit.
 - **Overlay** : le radar par-dessus le jeu, en mode de fenêtre Borderless, sans rien injecter dans Star Citizen.
 - **Groupe** : la position, l'orientation, le vaisseau et les boucliers de tes alliés, et des alertes à partager avec eux.
 
-## En images
+## Le radar et la starmap de Star Citizen en images
 
-| [![Le radar au-dessus de New Babbage](images/radar-new-babbage.jpg)](images/radar-new-babbage.jpg)<br>Le radar au-dessus de New Babbage | [![Près de Seraphim Station, au-dessus de Crusader](images/radar-seraphim.jpg)](images/radar-seraphim.jpg)<br>Près de Seraphim Station, au-dessus de Crusader |
+| [![Le radar au-dessus de New Babbage, Star Citizen](images/radar-new-babbage.jpg)](images/radar-new-babbage.jpg)<br>Le radar au-dessus de New Babbage | [![Près de Seraphim Station, au-dessus de Crusader, Star Citizen](images/radar-seraphim.jpg)](images/radar-seraphim.jpg)<br>Près de Seraphim Station, au-dessus de Crusader |
 | :---: | :---: |
-| [![Pendant un saut quantum](images/saut-quantum.jpg)](images/saut-quantum.jpg)<br>Pendant un saut quantum | [![Un jump point entre Pyro et Nyx](images/jump-point.jpg)](images/jump-point.jpg)<br>Un jump point entre Pyro et Nyx |
-| [![La starmap, ici Crusader et ses environs](images/starmap-crusader.jpg)](images/starmap-crusader.jpg)<br>La starmap, ici Crusader et ses environs | [![Lorville vue de près](images/lorville.jpg)](images/lorville.jpg)<br>Lorville vue de près |
+| [![Pendant un saut quantum, Star Citizen](images/saut-quantum.jpg)](images/saut-quantum.jpg)<br>Pendant un saut quantum | [![Un jump point entre Pyro et Nyx, Star Citizen](images/jump-point.jpg)](images/jump-point.jpg)<br>Un jump point entre Pyro et Nyx |
+| [![La starmap, ici Crusader et ses environs, Star Citizen](images/starmap-crusader.jpg)](images/starmap-crusader.jpg)<br>La starmap, ici Crusader et ses environs | [![Lorville vue de près, Star Citizen](images/lorville.jpg)](images/lorville.jpg)<br>Lorville vue de près |
 | [![La roue pour placer une alerte](images/alertes.jpg)](images/alertes.jpg)<br>La roue pour placer une alerte | [![L'état du corps et les blessures, à pied](images/mon-corps.jpg)](images/mon-corps.jpg)<br>L'état du corps et les blessures, à pied |
 
 Images de l'application en mode démonstration : les positions, les alertes et les blessures sont fictives. Clique sur une image pour l'agrandir.
 
-## En vidéo
+## StarRadar et Star Citizen en vidéo
 
-| [![Survol de New Babbage](images/video-survol-new-babbage.webp)](videos/survol-new-babbage.webp)<br>Survol de New Babbage ([mp4](videos/survol-new-babbage.mp4?raw=true)) | [![Des alliés et une alerte](images/video-allies-et-alerte.webp)](videos/allies-et-alerte.webp)<br>Des alliés et une alerte ([mp4](videos/allies-et-alerte.mp4?raw=true)) |
+| [![Survol de New Babbage, Star Citizen](images/video-survol-new-babbage.webp)](videos/survol-new-babbage.webp)<br>Survol de New Babbage ([mp4](videos/survol-new-babbage.mp4?raw=true)) | [![Des alliés et une alerte](images/video-allies-et-alerte.webp)](videos/allies-et-alerte.webp)<br>Des alliés et une alerte ([mp4](videos/allies-et-alerte.mp4?raw=true)) |
 | :---: | :---: |
 | [![Un saut quantum vers Hurston](images/video-saut-quantum.webp)](videos/saut-quantum.webp)<br>Un saut quantum vers Hurston ([mp4](videos/saut-quantum.mp4?raw=true)) | [![Un jump point, de Stanton à Nyx](images/video-jump-point.webp)](videos/jump-point.webp)<br>Un jump point, de Stanton à Nyx ([mp4](videos/jump-point.mp4?raw=true)) |
-| [![La starmap, de tous les systèmes à Orison](images/video-starmap.webp)](videos/starmap.webp)<br>La starmap, de tous les systèmes à Orison ([mp4](videos/starmap.mp4?raw=true)) | [![L'état du corps, quand le pouls monte](images/video-mon-corps.webp)](videos/mon-corps.webp)<br>L'état du corps, quand le pouls monte ([mp4](videos/mon-corps.mp4?raw=true)) |
+| [![La starmap, de tous les systèmes à Orison, Star Citizen](images/video-starmap.webp)](videos/starmap.webp)<br>La starmap, de tous les systèmes à Orison ([mp4](videos/starmap.mp4?raw=true)) | [![L'état du corps, quand le pouls monte](images/video-mon-corps.webp)](videos/mon-corps.webp)<br>L'état du corps, quand le pouls monte ([mp4](videos/mon-corps.mp4?raw=true)) |
 
 Clique sur un aperçu pour voir la vidéo entière. Le lien « mp4 » télécharge la version en haute qualité. Le vol et les alliés sont fictifs, et les sauts sont raccourcis.
 
-## Installation
+## Installer StarRadar pour Star Citizen
 
 1. Décompresser le zip dans un dossier, puis lancer `starradar.exe`.
 2. Dans les options de Star Citizen (Comms, FOIP, VR & Head Tracking), activer la télémétrie et choisir une clé. StarRadar la lit ensuite tout seul sur ce PC.
@@ -42,12 +42,12 @@ Clique sur un aperçu pour voir la vidéo entière. Le lien « mp4 » téléchar
 
 StarRadar cherche ses mises à jour ici et demande avant de les installer. Le zip contient aussi le serveur de partage, pour Windows et Linux, et le mode d'emploi complet.
 
-## English
+## English: 3D radar and starmap for Star Citizen
 
 StarRadar is a free, unofficial companion app for Star Citizen on Windows: a 3D radar, an interactive starmap and an in-game overlay, driven by the game's own telemetry. It also reads the game log and the text shown on screen, changes nothing in the game and sends it no commands.
 
 - **3D radar**: a bubble of up to 100 km around your ship, with terrain, stations and allies.
-- **3D starmap**: the Stanton, Pyro and Nyx systems, with their planets, moons, stations, outposts and jump points.
+- **3D starmap**: Star Citizen's Stanton, Pyro and Nyx systems, with their planets, moons, stations, outposts and jump points.
 - **Live telemetry**: quantum travel, heading, altitude, shields and body status.
 - **Overlay**: the radar on top of the game in Borderless window mode, with nothing injected into the game.
 - **Group tracking**: share position, orientation, ship and alerts with your friends or org in real time, through a server one of you hosts.
