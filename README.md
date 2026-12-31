@@ -6,7 +6,7 @@ StarRadar est un outil compagnon gratuit pour Star Citizen, une extension non of
 
 *[English summary below](#english-3d-radar-and-starmap-for-star-citizen)*
 
-**[Télécharger StarRadar 0.8.0](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.8.0.zip)** (Windows 10 ou 11, 64 bits)
+**[Télécharger StarRadar 0.8.1](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.8.1.zip)** (Windows 10 ou 11, 64 bits)
 
 - **Radar** : une bulle de 100 km au maximum autour de ton vaisseau, avec le relief, les stations et les alliés.
 - **Starmap de Star Citizen** : Stanton, Pyro et Nyx, avec leurs planètes, leurs stations et leurs avant-postes.
