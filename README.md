@@ -6,7 +6,7 @@ StarRadar est un outil compagnon gratuit pour Star Citizen, une extension non of
 
 *[English summary below](#english-3d-radar-and-starmap-for-star-citizen)*
 
-**[Télécharger StarRadar 0.8.1](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.8.1.zip)** (Windows 10 ou 11, 64 bits)
+**[Télécharger StarRadar 0.9.0](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.9.0.zip)** (Windows 10 ou 11, 64 bits)
 
 - **Radar** : une bulle de 100 km au maximum autour de ton vaisseau, avec le relief, les stations et les alliés.
 - **Starmap de Star Citizen** : Stanton, Pyro et Nyx, avec leurs planètes, leurs stations et leurs avant-postes.
@@ -40,7 +40,7 @@ Clique sur un aperçu pour voir la vidéo entière. Le lien « mp4 » téléchar
 2. Dans les options de Star Citizen (Comms, FOIP, VR & Head Tracking), activer la télémétrie et choisir une clé. StarRadar la lit ensuite tout seul sur ce PC.
 3. Pour voir ses alliés, saisir dans **Réglages** l'adresse et la clé du serveur de partage données par celui qui le tient.
 
-StarRadar cherche ses mises à jour ici et demande avant de les installer. Le zip contient aussi le serveur de partage, pour Windows et Linux, et le mode d'emploi complet.
+L'interface est en français ou en anglais, au choix dans les réglages. StarRadar cherche ses mises à jour ici et demande avant de les installer. Le zip contient aussi le serveur de partage, pour Windows et Linux, et le mode d'emploi complet.
 
 ## English: 3D radar and starmap for Star Citizen
 
@@ -52,7 +52,7 @@ StarRadar is a free, unofficial companion app for Star Citizen on Windows: a 3D 
 - **Overlay**: the radar on top of the game in Borderless window mode, with nothing injected into the game.
 - **Group tracking**: share position, orientation, ship and alerts with your friends or org in real time, through a server one of you hosts.
 
-The app's interface is currently in French only. The download link is at the top of this page.
+The app's interface is in English and French: it follows the language of Windows, and the first line of the settings changes it. The zip includes an English manual, README.en.md. The download link is at the top of this page.
 
 ## Soutenir le projet
 
