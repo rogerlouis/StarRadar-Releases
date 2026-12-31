@@ -6,14 +6,19 @@ StarRadar est un outil compagnon gratuit pour Star Citizen, une extension non of
 
 *[English summary below](#english-3d-radar-and-starmap-for-star-citizen)*
 
-**[Télécharger StarRadar 0.9.0](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.9.0.zip)** (Windows 10 ou 11, 64 bits)
+**[Télécharger StarRadar 0.10.0](https://github.com/rogerlouis/StarRadar-Releases/raw/main/StarRadar-0.10.0.zip)** (Windows 10 ou 11, 64 bits)
+
+> **Un souci, une idée, un avis ?** N'hésite pas à [ouvrir une issue](https://github.com/rogerlouis/StarRadar-Releases/issues), même pour un détail : j'attends vos retours, ce sont eux qui font avancer StarRadar. Dans l'application, **Signaler un problème** prépare un fichier à y joindre.
+>
+> **A problem, an idea, an opinion?** Please [open an issue](https://github.com/rogerlouis/StarRadar-Releases/issues), in English or French, even for a small thing: your feedback is what moves StarRadar forward. In the app, **Report a problem** prepares a file you can attach.
 
 - **Radar** : une bulle de 100 km au maximum autour de ton vaisseau, avec le relief, les stations et les alliés.
 - **Starmap de Star Citizen** : Stanton, Pyro et Nyx, avec leurs planètes, leurs stations et leurs avant-postes.
 - **Planètes de près** : le relief, les forêts, les buissons et les rochers de Star Citizen, selon le climat de l'endroit.
 - **Télémétrie en direct** : le trajet quantique, le cap, l'altitude, les boucliers et l'état du corps, lus dans les données que le jeu fournit.
 - **Overlay** : le radar par-dessus le jeu, en mode de fenêtre Borderless, sans rien injecter dans Star Citizen.
-- **Groupe** : la position, l'orientation, le vaisseau et les boucliers de tes alliés, et des alertes à partager avec eux.
+- **Groupe** : la position, l'orientation, le vaisseau et les boucliers de tes alliés, et des alertes à partager avec eux. Un groupe privé peut poser un point de ralliement.
+- **Raccourcis clavier** : une touche par type d'alerte et par vue, sans quitter le jeu.
 
 ## Le radar et la starmap de Star Citizen en images
 
@@ -50,15 +55,27 @@ StarRadar is a free, unofficial companion app for Star Citizen on Windows: a 3D 
 - **3D starmap**: Star Citizen's Stanton, Pyro and Nyx systems, with their planets, moons, stations, outposts and jump points.
 - **Live telemetry**: quantum travel, heading, altitude, shields and body status.
 - **Overlay**: the radar on top of the game in Borderless window mode, with nothing injected into the game.
-- **Group tracking**: share position, orientation, ship and alerts with your friends or org in real time, through a server one of you hosts.
+- **Group tracking**: share position, orientation, ship and alerts with your friends or org in real time, through a server one of you hosts. Private groups can set a rally point.
+- **Keyboard shortcuts**: one key per alert type and per view, without leaving the game.
 
 The app's interface is in English and French: it follows the language of Windows, and the first line of the settings changes it. The zip includes an English manual, README.en.md. The download link is at the top of this page.
 
 ## Soutenir le projet
 
-StarRadar est gratuit et le restera. Les dons sont facultatifs : ils soutiennent le développement et ne débloquent rien.
+StarRadar est gratuit et le restera. Les dons sont facultatifs : ils soutiennent le développement et ne débloquent rien, ni accès anticipé ni aide prioritaire. Ils vont à l'auteur de StarRadar, sillios sur Ko-fi. Roberts Space Industries (RSI) ne collecte pas ces dons et ne les approuve pas.
+
+*Donations are optional and unlock nothing: no early access, no priority support. They go to the author of StarRadar, sillios on Ko-fi. Roberts Space Industries (RSI) neither collects nor endorses them.*
 
 [![Soutenir StarRadar sur Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/sillios)
+
+## Données personnelles
+
+- **Sur ton PC** : StarRadar lit la télémétrie, le journal du jeu et le texte affiché à l'écran. Tout reste sur ton PC tant que le partage est coupé, et il l'est au départ.
+- **Avec le partage** : ton pseudo, ta position, ton orientation, ton vaisseau, ses boucliers, ta destination si tu ne la caches pas, tes alertes et les repères que tu partages vont au serveur que tu as choisi, puis aux joueurs de ton groupe. Le serveur ne les garde qu'en mémoire : une alerte 12 heures au plus, un repère jusqu'à son retrait ou 30 jours sans personne dans le groupe. Rien n'y est écrit sur disque.
+- **Internet** : StarRadar télécharge la liste des lieux et ses mises à jour depuis GitHub, sans rien envoyer sur toi.
+- **Contact** : pour toute question sur tes données, [ouvre une issue](https://github.com/rogerlouis/StarRadar-Releases/issues). Elles sont publiques : n'y écris rien de personnel.
+
+*Everything StarRadar reads stays on your PC while sharing is off, which is the default. With sharing on, your player name, position, heading, ship, shields, destination (unless hidden), alerts and shared markers go to the server you chose, then to your group. The server keeps them in memory only. For any question about your data, [open an issue](https://github.com/rogerlouis/StarRadar-Releases/issues); issues are public, so write nothing personal there.*
 
 ## Bon à savoir
 

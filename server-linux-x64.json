@@ -1,7 +1,7 @@
 {
   "what": "server-linux-x64",
-  "version": "0.9.0",
-  "size": 3630296,
-  "sha256": "0cd27a67cb665100afc6d1e655be0dcfab6b986429944446e61372845dabe940",
-  "sign": "2b36cb36f98c5a69aed23edae44c6251ed3c61f5a16844772fc448b2ddde0ba862eba1a797087720fbcf5a9f437b2554dfd11d87bd8d69328744f4db4c647503"
+  "version": "0.10.0",
+  "size": 3656456,
+  "sha256": "9e3bb5e2aba601f6b8f88feedbb3d6dd1a32a1768ba62dac026b6f32ae15f483",
+  "sign": "8a8b5cbbf736ee2f43f5b9dc3bcac41e183c2e322cb32f97e454126b806647f5a471c490e4f37c6623072dd3ceddaaa6aa6e053a26681e8cd9d629f2ff2b4a06"
 }
