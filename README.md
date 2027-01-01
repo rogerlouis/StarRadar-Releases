@@ -10,7 +10,7 @@
 
 StarRadar is a free, unofficial companion app for Star Citizen on Windows: a 3D radar, an interactive starmap and an in-game overlay, driven by the game's own telemetry. It also reads the game log and the text shown on screen, changes nothing in the game and sends it no commands.
 
-**[Download StarRadar 0.14.4](https://github.com/rogerlouis/StarRadar-Releases/releases/latest/download/StarRadar.zip)** (Windows 10 or 11, 64-bit)
+**[Download StarRadar 0.14.5](https://github.com/rogerlouis/StarRadar-Releases/releases/latest/download/StarRadar.zip)** (Windows 10 or 11, 64-bit)
 
 > **A problem, an idea, an opinion?** Please [open an issue](https://github.com/rogerlouis/StarRadar-Releases/issues), even for a small thing: your feedback is what moves StarRadar forward. In the app, **Report a problem** prepares a file you can attach.
 
@@ -53,7 +53,7 @@ Click a preview to watch the whole video. The "mp4" link downloads the high-qual
 2. In the Star Citizen options (Comms, FOIP, VR & Head Tracking), turn on telemetry and choose a key. StarRadar then reads it by itself on this PC.
 3. Follow the guide that opens on the first start. To see your allies, it asks for the address and key of the sharing server, given by whoever hosts it.
 
-The interface is in English or French: it follows the language of Windows, and the first line of the settings changes it. StarRadar looks for its updates here and asks before installing them. The zip also contains the sharing server, for Windows and Linux, and an English manual, `README.en.md`.
+The interface is in English or French: StarRadar asks at the first start, and the first line of the settings changes it. StarRadar looks for its updates here and asks before installing them. The zip also contains the sharing server, for Windows and Linux, and an English manual, `README.en.md`.
 
 ### Supporting the project
 
@@ -82,7 +82,7 @@ StarRadar is an unofficial fan project. It is neither affiliated with nor endors
 
 StarRadar est un outil compagnon gratuit pour Star Citizen, une extension non officielle qui tourne à côté du jeu ou par-dessus, en overlay. Il lit la télémétrie du jeu pour afficher ton vaisseau et tes alliés sur un radar 3D et une carte de Stanton, Pyro et Nyx.
 
-**[Télécharger StarRadar 0.14.4](https://github.com/rogerlouis/StarRadar-Releases/releases/latest/download/StarRadar.zip)** (Windows 10 ou 11, 64 bits)
+**[Télécharger StarRadar 0.14.5](https://github.com/rogerlouis/StarRadar-Releases/releases/latest/download/StarRadar.zip)** (Windows 10 ou 11, 64 bits)
 
 > **Un souci, une idée, un avis ?** N'hésite pas à [ouvrir une issue](https://github.com/rogerlouis/StarRadar-Releases/issues), même pour un détail : j'attends vos retours, ce sont eux qui font avancer StarRadar. Dans l'application, **Signaler un problème** prépare un fichier à y joindre.
 
