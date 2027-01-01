@@ -1,7 +1,7 @@
 {
   "what": "server-windows",
-  "version": "0.14.5",
-  "size": 3993088,
-  "sha256": "3beeadf79fe8bdb48e33ede2ceeca71b2318a77ae8026b47131b44a61f0cae3d",
-  "sign": "b9c205dd563c98df1e7b6d725e1a2f2077f2ce735d4a2f252250d9032dc6c060c80f54755c466c846e6aab14e45a9fd6d0bb1c9ce3cb0974e27a23d2715e9f0b"
+  "version": "0.14.6",
+  "size": 3993600,
+  "sha256": "382c9e4bfd8093e294eb61902b546eb83b96daa521047b413e6b5bb018a3953f",
+  "sign": "e99b690fd8fa4199d96dedee3ea1a5a5c7f66a0cd9cd7751f2bd730be68f7d166a3a875b572f669ad728817b140003a45ed7719c6bbab76deb45e0ac902ba90d"
 }
