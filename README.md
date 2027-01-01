@@ -10,7 +10,7 @@
 
 StarRadar is a free, unofficial companion app for Star Citizen on Windows: a 3D radar, an interactive starmap and an in-game overlay, driven by the game's own telemetry. It also reads the game log and the text shown on screen, changes nothing in the game and sends it no commands.
 
-**[Download StarRadar 0.14.11](https://github.com/rogerlouis/StarRadar-Releases/releases/latest/download/StarRadar.zip)** (Windows 10 or 11, 64-bit)
+**[Download StarRadar 0.14.12](https://github.com/rogerlouis/StarRadar-Releases/releases/latest/download/StarRadar.zip)** (Windows 10 or 11, 64-bit)
 
 > **A problem, an idea, an opinion?** Please [open an issue](https://github.com/rogerlouis/StarRadar-Releases/issues), even for a small thing: your feedback is what moves StarRadar forward. In the app, **Report a problem** prepares a file you can attach.
 
@@ -64,7 +64,7 @@ StarRadar is free and will stay free. Donations are optional: they support devel
 ### Personal data
 
 - **On your PC**: StarRadar reads the telemetry, the game log and the text shown on screen. Everything stays on your PC while sharing is off, which is the default.
-- **With sharing on**: your player name, role, position, heading, ship, its shields, your destination unless you hide it, your alerts and the markers you share go to the server you chose, then to the players in your group. The server keeps them in memory only: an alert for 12 hours at most, a marker until it is removed or until the group has been empty for 30 days. Nothing is written to disk there.
+- **With sharing on**: your player name, role, position, heading, ship, its shields, your destination, your alerts and the markers you share go to the server you chose, then to the players in your group. The server keeps them in memory only: an alert for 12 hours at most, a marker until it is removed or until the group has been empty for 30 days. Nothing is written to disk there.
 - **Internet**: StarRadar downloads the list of places and its updates from GitHub, and sends nothing about you.
 - **Contact**: for any question about your data, [open an issue](https://github.com/rogerlouis/StarRadar-Releases/issues). Issues are public, so write nothing personal there.
 
@@ -82,7 +82,7 @@ StarRadar is an unofficial fan project. It is neither affiliated with nor endors
 
 StarRadar est un outil compagnon gratuit pour Star Citizen, une extension non officielle qui tourne à côté du jeu ou par-dessus, en overlay. Il lit la télémétrie du jeu pour afficher ton vaisseau et tes alliés sur un radar 3D et une carte de Stanton, Pyro et Nyx.
 
-**[Télécharger StarRadar 0.14.11](https://github.com/rogerlouis/StarRadar-Releases/releases/latest/download/StarRadar.zip)** (Windows 10 ou 11, 64 bits)
+**[Télécharger StarRadar 0.14.12](https://github.com/rogerlouis/StarRadar-Releases/releases/latest/download/StarRadar.zip)** (Windows 10 ou 11, 64 bits)
 
 > **Un souci, une idée, un avis ?** N'hésite pas à [ouvrir une issue](https://github.com/rogerlouis/StarRadar-Releases/issues), même pour un détail : j'attends vos retours, ce sont eux qui font avancer StarRadar. Dans l'application, **Signaler un problème** prépare un fichier à y joindre.
 
@@ -136,7 +136,7 @@ StarRadar est gratuit et le restera. Les dons sont facultatifs : ils soutiennent
 ### Données personnelles
 
 - **Sur ton PC** : StarRadar lit la télémétrie, le journal du jeu et le texte affiché à l'écran. Tout reste sur ton PC tant que le partage est coupé, et il l'est au départ.
-- **Avec le partage** : ton pseudo, ton rôle, ta position, ton orientation, ton vaisseau, ses boucliers, ta destination si tu ne la caches pas, tes alertes et les repères que tu partages vont au serveur que tu as choisi, puis aux joueurs de ton groupe. Le serveur ne les garde qu'en mémoire : une alerte 12 heures au plus, un repère jusqu'à son retrait ou 30 jours sans personne dans le groupe. Rien n'y est écrit sur disque.
+- **Avec le partage** : ton pseudo, ton rôle, ta position, ton orientation, ton vaisseau, ses boucliers, ta destination, tes alertes et les repères que tu partages vont au serveur que tu as choisi, puis aux joueurs de ton groupe. Le serveur ne les garde qu'en mémoire : une alerte 12 heures au plus, un repère jusqu'à son retrait ou 30 jours sans personne dans le groupe. Rien n'y est écrit sur disque.
 - **Internet** : StarRadar télécharge la liste des lieux et ses mises à jour depuis GitHub, sans rien envoyer sur toi.
 - **Contact** : pour toute question sur tes données, [ouvre une issue](https://github.com/rogerlouis/StarRadar-Releases/issues). Elles sont publiques : n'y écris rien de personnel.
 
