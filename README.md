@@ -10,7 +10,7 @@
 
 StarRadar is a free, unofficial companion app for Star Citizen on Windows: a 3D radar, an interactive starmap and an in-game overlay, driven by the game's own telemetry. It also reads the game log and the text shown on screen, changes nothing in the game and sends it no commands.
 
-**[Download StarRadar 0.14.10](https://github.com/rogerlouis/StarRadar-Releases/releases/latest/download/StarRadar.zip)** (Windows 10 or 11, 64-bit)
+**[Download StarRadar 0.14.11](https://github.com/rogerlouis/StarRadar-Releases/releases/latest/download/StarRadar.zip)** (Windows 10 or 11, 64-bit)
 
 > **A problem, an idea, an opinion?** Please [open an issue](https://github.com/rogerlouis/StarRadar-Releases/issues), even for a small thing: your feedback is what moves StarRadar forward. In the app, **Report a problem** prepares a file you can attach.
 
@@ -82,7 +82,7 @@ StarRadar is an unofficial fan project. It is neither affiliated with nor endors
 
 StarRadar est un outil compagnon gratuit pour Star Citizen, une extension non officielle qui tourne à côté du jeu ou par-dessus, en overlay. Il lit la télémétrie du jeu pour afficher ton vaisseau et tes alliés sur un radar 3D et une carte de Stanton, Pyro et Nyx.
 
-**[Télécharger StarRadar 0.14.10](https://github.com/rogerlouis/StarRadar-Releases/releases/latest/download/StarRadar.zip)** (Windows 10 ou 11, 64 bits)
+**[Télécharger StarRadar 0.14.11](https://github.com/rogerlouis/StarRadar-Releases/releases/latest/download/StarRadar.zip)** (Windows 10 ou 11, 64 bits)
 
 > **Un souci, une idée, un avis ?** N'hésite pas à [ouvrir une issue](https://github.com/rogerlouis/StarRadar-Releases/issues), même pour un détail : j'attends vos retours, ce sont eux qui font avancer StarRadar. Dans l'application, **Signaler un problème** prépare un fichier à y joindre.
 
